@@ -1,0 +1,66 @@
+{
+  "business": {
+    "name": "Sparky Solutions",
+    "trade": "Electrician",
+    "tagline": "Reliable electrical services across Sydney's Eastern Suburbs",
+    "established": "2009",
+    "license": "EC12345"
+  },
+  "contact": {
+    "phone": "+61400123456",
+    "email": "info@sparkysolutions.com.au",
+    "address": "Bondi, NSW 2026"
+  },
+  "serviceArea": ["Bondi", "Coogee", "Randwick", "Bronte", "Tamarama"],
+  "about": {
+    "headline": "15 Years of Expert Electrical Work",
+    "story": "Sparky Solutions started in 2009 with one van and a mission: provide honest, reliable electrical services to Sydney families. Today we're a team of 6 licensed electricians serving the Eastern Suburbs. We specialize in residential rewiring, emergency repairs, and smart home installations.",
+    "highlights": [
+      "Licensed & Insured",
+      "24/7 Emergency Service",
+      "Free Quotes",
+      "Lifetime Workmanship Guarantee"
+    ]
+  },
+  "services": [
+    {
+      "title": "Residential Electrical",
+      "description": "Complete home electrical services including rewiring, switchboard upgrades, lighting installations, and safety inspections.",
+      "icon": "home"
+    },
+    {
+      "title": "Commercial Electrical",
+      "description": "Electrical fit-outs for offices, retail spaces, and commercial properties. Efficient, compliant, and minimal disruption.",
+      "icon": "building"
+    },
+    {
+      "title": "Emergency Repairs",
+      "description": "24/7 emergency electrical repairs. Power outages, faulty wiring, safety hazards — we respond fast.",
+      "icon": "bolt"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Sarah M.",
+      "rating": 5,
+      "text": "Fixed our power outage in 30 minutes on a Sunday! Professional, friendly, and fairly priced. Highly recommend."
+    },
+    {
+      "author": "David K.",
+      "rating": 5,
+      "text": "Great job rewiring our old terrace. Clean work, explained everything, and came in on budget."
+    }
+  ],
+  "social": {
+    "facebook": "https://facebook.com/sparkysolutions",
+    "instagram": "https://instagram.com/sparkysolutions"
+  },
+  "cta": {
+    "primary": "Get a Free Quote",
+    "emergency": "24/7 Emergency: 0400 123 456"
+  },
+  "seo": {
+    "title": "Electrician Bondi | Sparky Solutions",
+    "description": "Professional electrical services in Bondi and Sydney's Eastern Suburbs. 15+ years experience. Emergency repairs, rewiring, lighting. Free quotes."
+  }
+}
